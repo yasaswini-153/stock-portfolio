@@ -1,0 +1,30 @@
+# Stock Portfolio Tracker Using Python
+
+## Project Overview
+The Stock Portfolio Tracker is a Python-based application that helps users manage and track their stock investments. It allows users to add stocks, store purchase details, and calculate the total portfolio value.
+
+## Features
+- Add stock details
+- Store quantity and purchase price
+- View portfolio summary
+- Calculate total investment value
+- Simple command-line interface
+
+## Technologies Used
+- Python 3
+
+## Project Structure
+
+Stock-Portfolio-Tracker/
+│
+├── stock_portfolio_tracker.py
+└── README.md
+
+## How to Run
+
+1. Install Python 3.
+2. Open Terminal or Command Prompt.
+3. Navigate to the project folder.
+
+```bash
+cd Stock-Portfolio-Tracker
